@@ -9,9 +9,9 @@ admin.extras	Prestations	Extras	Servizi extra	Servicios adicionales	Zusatzleistu
 admin.promotions	Offres	Offers	Offerte	Ofertas	Angebote
 admin.content	Contenus	Content	Contenuti	Contenidos	Inhalte
 admin.integration	Connexion Beds24	Beds24 connection	Connessione Beds24	Conexión Beds24	Beds24-Anbindung
-admin.reset	Réinitialiser la interface	Reset the local	Reimposta la locale	Restablecer la local	zurücksetzen
+admin.reset	Réinitialiser les données	Reset data	Reimposta i dati	Restablecer los datos	Daten zurücksetzen
 admin.occupancy	Occupation · 14 prochains jours	Occupancy · next 14 days	Occupazione · prossimi 14 giorni	Ocupación · próximos 14 días	Auslastung · nächste 14 Tage
-admin.revenue	Séjours à venir · total simulé	Upcoming stays · simulated total	Prossimi soggiorni · totale simulato	Próximas estancias · total simulado	Kommende Aufenthalte · simulierter Gesamtwert
+admin.revenue	Séjours à venir · total	Upcoming stays · total	Prossimi soggiorni · totale	Próximas estancias · total	Kommende Aufenthalte · Gesamtbetrag
 admin.confirmed	Séjours confirmés	Confirmed stays	Soggiorni confermati	Estancias confirmadas	Bestätigte Aufenthalte
 admin.cancelled	Séjours annulés	Cancelled stays	Soggiorni annullati	Estancias canceladas	Stornierte Aufenthalte
 admin.liveTitle	Une maison, les mêmes données.	One house, one set of data.	Una casa, gli stessi dati.	Una casa, los mismos datos.	Ein Haus, dieselben Daten.

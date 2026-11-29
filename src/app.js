@@ -7,7 +7,7 @@ import {createProvider} from './providers/index.js?v=20261129-copy2';
 import {makeUI} from './ui.js?v=20261129-copy2';
 const language=document.documentElement.lang,route=document.body.dataset.route;
 async function boot(){
- const response=await fetch(BASE+'assets/i18n/'+language+'.json?v=20261129-copy3');if(!response.ok)throw Error('catalog');
+ const response=await fetch(BASE+'assets/i18n/'+language+'.json?v=20261129-polish');if(!response.ok)throw Error('catalog');
  const i18n=createI18n(language,await response.json()),{t,money,number}=i18n,ui=makeUI(i18n),store=await new HotelStore().open(),provider=await createProvider({mode:'local',store});
  const context={i18n,ui,store,provider};
  // Public only: all data belongs to this browser. No remote credential is present.

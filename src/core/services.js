@@ -1,5 +1,5 @@
-import {HotelError,dayISO,addDays,parseDay} from './dates.js';
-import {TEST_GUESTS} from './profiles.js';
+import {HotelError,dayISO,addDays,parseDay} from './dates.js?v=20261129-clean';
+import {TEST_GUESTS} from './profiles.js?v=20261129-clean';
 export const MENUS=[{id:'lunch',adultPrice:4800,childPrice:2400,service:'lunch',items:3},{id:'maquis',adultPrice:6800,childPrice:2400,service:'dinner',items:3},{id:'garden',adultPrice:5800,childPrice:2400,service:'both',items:3}];
 export const TABLES=[{id:'R1',capacity:2},{id:'R2',capacity:2},{id:'R3',capacity:4},{id:'R4',capacity:4},{id:'R5',capacity:6},{id:'R6',capacity:6}];
 export const TABLE_TIMES=['12:00','12:30','13:00','19:30','20:00','20:30'];

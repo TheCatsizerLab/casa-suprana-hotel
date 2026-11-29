@@ -1,6 +1,6 @@
-import {asset,escapeHTML as e,pathFor} from './config.js';
-import {ROOMS,TEST_GUESTS} from './core/data.js';
-import {addDays,dayISO} from './core/dates.js';
+import {asset,escapeHTML as e,pathFor} from './config.js?v=20261129-clean';
+import {ROOMS,TEST_GUESTS} from './core/data.js?v=20261129-clean';
+import {addDays,dayISO} from './core/dates.js?v=20261129-clean';
 export function makeUI(i18n){
  const {t,language,money,date,plural}=i18n,T=(key,values)=>e(t(key,values));
  const image=room=>`<img src="${asset('images/'+room.image+'-960.webp')}" width="960" height="720" alt="${T('image.'+room.image)}" loading="lazy">`;

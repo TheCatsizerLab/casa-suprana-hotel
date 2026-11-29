@@ -1,10 +1,10 @@
-import {installAtelier} from './atelier.js';
-import {BASE,LANGUAGES,ORIGIN,pathFor,escapeHTML as e} from './config.js';
-import {createI18n} from './i18n.js';
-import {HotelStore} from './core/store.js';
-import {addDays,dayISO} from './core/dates.js';
-import {createProvider} from './providers/index.js';
-import {makeUI} from './ui.js';
+import {installAtelier} from './atelier.js?v=20261129-clean';
+import {BASE,LANGUAGES,ORIGIN,pathFor,escapeHTML as e} from './config.js?v=20261129-clean';
+import {createI18n} from './i18n.js?v=20261129-clean';
+import {HotelStore} from './core/store.js?v=20261129-clean';
+import {addDays,dayISO} from './core/dates.js?v=20261129-clean';
+import {createProvider} from './providers/index.js?v=20261129-clean';
+import {makeUI} from './ui.js?v=20261129-clean';
 const language=document.documentElement.lang,route=document.body.dataset.route;
 async function boot(){
  const response=await fetch(BASE+'assets/i18n/'+language+'.json');if(!response.ok)throw Error('catalog');

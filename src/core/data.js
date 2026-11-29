@@ -1,6 +1,6 @@
-import {addDays,dayISO} from './dates.js';
-import {seedServices} from './services.js';
-export {TEST_GUESTS} from './profiles.js';
+import {addDays,dayISO} from './dates.js?v=20261129-clean';
+import {seedServices} from './services.js?v=20261129-clean';
+export {TEST_GUESTS} from './profiles.js?v=20261129-clean';
 export const ROOMS=[
  {id:'garden',route:'garden',units:6,prefix:'J',area:28,adults:2,children:0,capacity:2,base:22000,image:'room-stone',features:['garden','shower','king']},
  {id:'sea',route:'sea',units:6,prefix:'M',area:32,adults:2,children:1,capacity:2,base:28500,image:'room-sea',features:['sea','balcony','king']},

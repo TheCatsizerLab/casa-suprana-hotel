@@ -1,4 +1,4 @@
-import {LOCALES,LANGUAGES} from './config.js';
+import {LOCALES,LANGUAGES} from './config.js?v=20261129-clean';
 export function createI18n(language,messages){
  if(!LANGUAGES.includes(language))throw Error('Unsupported language');
  const locale=LOCALES[language],rules=new Intl.PluralRules(locale);

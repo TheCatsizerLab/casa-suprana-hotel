@@ -1,5 +1,5 @@
-import {HotelError,addDays,dayISO,nightsBetween,overlaps,parseDay,validateStay} from './dates.js';
-import {ROOMS,TEST_GUESTS,unitsFor} from './data.js';
+import {HotelError,addDays,dayISO,nightsBetween,overlaps,parseDay,validateStay} from './dates.js?v=20261129-clean';
+import {ROOMS,TEST_GUESTS,unitsFor} from './data.js?v=20261129-clean';
 export const getRoom=id=>{const room=ROOMS.find(r=>r.id===id);if(!room)throw new HotelError('unknownRoom');return room;};
 export const fits=(room,{adults,children})=>adults<=room.adults&&children<=room.children&&adults+children<=room.capacity;
 export const seasonFactor=iso=>{const month=parseDay(iso).getUTCMonth()+1;return month===7||month===8?15000:month===6?13000:[4,5,9,10].includes(month)?11800:10000;};

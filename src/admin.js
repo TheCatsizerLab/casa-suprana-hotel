@@ -1,8 +1,8 @@
-import {serviceAdmin} from './service-admin.js';
-import {BASE,pathFor,escapeHTML as e} from './config.js';
-import {ROOMS,TEST_GUESTS} from './core/data.js';
-import {dayISO,addDays} from './core/dates.js';
-import {availableUnits,statistics} from './core/engine.js';
+import {serviceAdmin} from './service-admin.js?v=20261129-clean';
+import {BASE,pathFor,escapeHTML as e} from './config.js?v=20261129-clean';
+import {ROOMS,TEST_GUESTS} from './core/data.js?v=20261129-clean';
+import {dayISO,addDays} from './core/dates.js?v=20261129-clean';
+import {availableUnits,statistics} from './core/engine.js?v=20261129-clean';
 export async function mountAdmin(context){
  const {i18n,ui,store,provider}=context;
  const services=serviceAdmin(context);

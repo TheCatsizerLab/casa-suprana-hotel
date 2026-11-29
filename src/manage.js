@@ -1,8 +1,8 @@
-import {serviceManage} from './service-manage.js';
-import {pathFor,escapeHTML as e} from './config.js';
-import {TEST_GUESTS} from './core/data.js';
-import {cancellationTerms} from './core/engine.js';
-import {dayISO,addDays} from './core/dates.js';
+import {serviceManage} from './service-manage.js?v=20261129-clean';
+import {pathFor,escapeHTML as e} from './config.js?v=20261129-clean';
+import {TEST_GUESTS} from './core/data.js?v=20261129-clean';
+import {cancellationTerms} from './core/engine.js?v=20261129-clean';
+import {dayISO,addDays} from './core/dates.js?v=20261129-clean';
 export async function mountManage(context){
  const {i18n,ui,store,provider}=context;
  const {t,language,money}=i18n,{T,summary}=ui,root=document.querySelector('#manage-app'),params=new URLSearchParams(location.search);let current=null,changeQuote=null;

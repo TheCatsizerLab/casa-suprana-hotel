@@ -1,8 +1,8 @@
-import {pathFor,escapeHTML as e} from './config.js';
-import {TEST_GUESTS} from './core/profiles.js';
-import {TABLES} from './core/services.js';
-import {dayISO,addDays} from './core/dates.js';
-import {makeServiceUI} from './service-booking.js';
+import {pathFor,escapeHTML as e} from './config.js?v=20261129-clean';
+import {TEST_GUESTS} from './core/profiles.js?v=20261129-clean';
+import {TABLES} from './core/services.js?v=20261129-clean';
+import {dayISO,addDays} from './core/dates.js?v=20261129-clean';
+import {makeServiceUI} from './service-booking.js?v=20261129-clean';
 export function serviceAdmin(context){
  const {i18n,ui,provider}=context,{date,money,language}=i18n,{T}=ui,svc=makeServiceUI(context);
  const records=bookings=>bookings.length?[...bookings].sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time)).map(b=>`<article class="admin-record"><div class="actions" style="justify-content:space-between"><h3>${e(svc.title(b))}</h3><span class="status-label${b.status==='cancelled'?' cancelled':''}">${T('manage.'+b.status)}</span></div><p>${e(b.reference)} · ${e(TEST_GUESTS.find(g=>g.id===b.guestId).name)}<br>${e(date(b.date))} · ${e(b.time)} · ${e(ui.guestSummary(b))}<br>${e(money(b.price.total))}</p><div class="actions"><a class="small-button" href="${pathFor('manage',language)}?reference=${b.reference}&guestId=${b.guestId}">${T('ui.details')}</a>${b.status==='confirmed'?`<a class="small-button" href="${pathFor('manage',language)}?reference=${b.reference}&guestId=${b.guestId}&cancel=1">${T('service.cancel')}</a>`:''}</div></article>`).join(''):`<p>${T('ui.empty')}</p>`;

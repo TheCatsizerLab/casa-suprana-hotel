@@ -1,0 +1,5 @@
+29 novembre 2026
+
+Retrait des liens vers les administrations dans les pages publiques et les modèles de génération, toutes langues. Casa : pied de page ; Valmer : en-tête, menu mobile, pied de page et plan du site. Les fiches historiques qui proposaient ces accès sont également corrigées. Les pages et fonctionnalités administratives sont conservées pour un accès direct par le propriétaire.
+
+Contrôle statique des liens HTML effectué ; aucun lien vers /administration/ en dehors des sélecteurs de langue des pages d’administration Casa. Génération Casa et syntaxe des sources municipales vérifiées. Aucune campagne de tests métier. Sauvegardes ciblées avant modification dans le projet Sapara, backups/2026-11-29-remove-demo-admin.

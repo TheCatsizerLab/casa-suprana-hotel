@@ -1,4 +1,4 @@
-import {HotelError} from '../core/dates.js?v=20261129-clean';
+import {HotelError} from '../core/dates.js?v=20261129-copy2';
 // Browser adapter: talks only to the owner's authenticated server, never to Beds24.
 export class Beds24Provider{
  constructor(endpoint){const parsed=new URL(endpoint,location.origin);if(parsed.origin!==location.origin||parsed.protocol!=='https:')throw new HotelError('serviceUnavailable');this.endpoint=parsed.href.replace(/\/$/,'');this.kind='beds24';}

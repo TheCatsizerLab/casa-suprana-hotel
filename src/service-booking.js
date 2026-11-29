@@ -1,7 +1,7 @@
-import {pathFor,escapeHTML as e} from './config.js?v=20261129-clean';
-import {TEST_GUESTS} from './core/profiles.js?v=20261129-clean';
-import {MENUS,ACTIVITIES,TABLE_TIMES,serviceOf} from './core/services.js?v=20261129-clean';
-import {dayISO,addDays,parseDay} from './core/dates.js?v=20261129-clean';
+import {pathFor,escapeHTML as e} from './config.js?v=20261129-copy2';
+import {TEST_GUESTS} from './core/profiles.js?v=20261129-copy2';
+import {MENUS,ACTIVITIES,TABLE_TIMES,serviceOf} from './core/services.js?v=20261129-copy2';
+import {dayISO,addDays,parseDay} from './core/dates.js?v=20261129-copy2';
 export function makeServiceUI({i18n,ui}){
  const {t,date,money,language}=i18n,{T}=ui;
  const title=q=>q.kind==='table'?t('menu.'+q.menuId+'.name'):t('activity.'+q.activityId+'.name');

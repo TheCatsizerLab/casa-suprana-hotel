@@ -1,5 +1,5 @@
-import {seedState} from './data.js?v=20261129-clean';
-import {ensureServices} from './services.js?v=20261129-clean';
+import {seedState} from './data.js?v=20261129-copy2';
+import {ensureServices} from './services.js?v=20261129-copy2';
 export class HotelStore{
  constructor(){this.database=null;this.memory=null;this.persistent=true;this.listeners=new Set();this.queue=Promise.resolve();this.channel=typeof BroadcastChannel!=='undefined'?new BroadcastChannel('avelune-hotel-updates'):null;this.channel?.addEventListener('message',()=>this.notify());}
  async open(){if(this.database||this.memory)return this;try{this.database=await new Promise((resolve,reject)=>{const r=indexedDB.open('avelune-hotel-demo',1);r.onupgradeneeded=()=>r.result.createObjectStore('state');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onblocked=()=>reject(Error('blocked'));});await this.mutate(s=>{ensureServices(s);return s;});}catch{this.database=null;this.memory=seedState();this.persistent=false;}return this;}

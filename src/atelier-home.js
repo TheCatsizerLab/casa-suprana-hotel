@@ -1,4 +1,4 @@
-import {sprig,horizon,compass} from './atelier-art.js?v=20261129-clean';
+import {sprig,horizon,compass} from './atelier-art.js?v=20261129-copy2';
 
 export function atelierHeader({route,T,link,picker,mark,home}){
  return `<a class="skip" href="#main">${T('ui.skip')}</a>

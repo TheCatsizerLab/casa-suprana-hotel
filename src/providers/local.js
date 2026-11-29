@@ -1,7 +1,7 @@
-import {quote,search,createBooking,findBooking,changeBooking,cancelBooking,addBlock,updateRate} from '../core/engine.js?v=20261129-clean';
-import {ROOMS} from '../core/data.js?v=20261129-clean';
-import {quoteTable,quoteActivity,createServiceBooking,findServiceBooking,changeServiceBooking,cancelServiceBooking,addTableBlock,setActivityLimit,ensureServices} from '../core/services.js?v=20261129-clean';
-import {HotelError} from '../core/dates.js?v=20261129-clean';
+import {quote,search,createBooking,findBooking,changeBooking,cancelBooking,addBlock,updateRate} from '../core/engine.js?v=20261129-copy2';
+import {ROOMS} from '../core/data.js?v=20261129-copy2';
+import {quoteTable,quoteActivity,createServiceBooking,findServiceBooking,changeServiceBooking,cancelServiceBooking,addTableBlock,setActivityLimit,ensureServices} from '../core/services.js?v=20261129-copy2';
+import {HotelError} from '../core/dates.js?v=20261129-copy2';
 export class LocalProvider{
  constructor(store){this.store=store;this.kind='local';}
  async listRooms(){return ROOMS;}

@@ -1,5 +1,5 @@
-import {pathFor,escapeHTML as e} from './config.js?v=20261129-clean';
-import {ROOMS,TEST_GUESTS} from './core/data.js?v=20261129-clean';
+import {pathFor,escapeHTML as e} from './config.js?v=20261129-copy2';
+import {ROOMS,TEST_GUESTS} from './core/data.js?v=20261129-copy2';
 export async function mountBooking({i18n,ui,store,provider}){
  const {t,language,money,plural}=i18n,{T,image,summary,terms}=ui,root=document.querySelector('#booking-app'),formTemplate=root.querySelector('#stay-search').outerHTML;
  const params=new URLSearchParams(location.search),state={input:{},selection:null,quote:null,guestId:params.get('guestId')||'camille'};

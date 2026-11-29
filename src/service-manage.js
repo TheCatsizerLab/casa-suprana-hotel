@@ -1,7 +1,7 @@
-import {pathFor,escapeHTML as e} from './config.js?v=20261129-clean';
-import {TEST_GUESTS} from './core/profiles.js?v=20261129-clean';
-import {dayISO} from './core/dates.js?v=20261129-clean';
-import {makeServiceUI} from './service-booking.js?v=20261129-clean';
+import {pathFor,escapeHTML as e} from './config.js?v=20261129-copy2';
+import {TEST_GUESTS} from './core/profiles.js?v=20261129-copy2';
+import {dayISO} from './core/dates.js?v=20261129-copy2';
+import {makeServiceUI} from './service-booking.js?v=20261129-copy2';
 export function serviceManage(context,{root,listTarget,detailTarget}){
  const {i18n,ui,store,provider}=context,{t,language,money}=i18n,{T}=ui,svc=makeServiceUI(context);let current;
  async function list(){const data=(await store.read()).services,bookings=[...data.tableBookings,...data.activityBookings].sort((a,b)=>b.created.localeCompare(a.created));listTarget.innerHTML=bookings.length?bookings.map(b=>`<article class="saved-booking"><div><h3>${e(svc.title(b))}</h3><p>${e(i18n.date(b.date))} · ${e(b.time)}<br>${e(b.reference)} · <span class="status-label${b.status==='cancelled'?' cancelled':''}">${T('manage.'+b.status)}</span></p></div><button class="small-button" data-service-reference="${e(b.reference)}" data-service-guest="${b.guestId}">${T('ui.details')}</button></article>`).join(''):`<p>${T('ui.empty')}</p><div class="actions" style="margin-top:1.5rem"><a class="text-link" href="${pathFor('tableBooking',language)}">${T('nav.tableBooking')}</a><a class="text-link" href="${pathFor('activityBooking',language)}">${T('nav.activityBooking')}</a></div>`;listTarget.querySelectorAll('[data-service-reference]').forEach(button=>button.addEventListener('click',async()=>{const form=root.querySelector('#find-booking');form.elements.reference.value=button.dataset.serviceReference;form.elements.guestId.value=button.dataset.serviceGuest;await lookup(button.dataset.serviceReference,TEST_GUESTS.find(g=>g.id===button.dataset.serviceGuest).email);}));}

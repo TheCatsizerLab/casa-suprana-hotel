@@ -1,5 +1,5 @@
 /* Casa Suprana — an original island travel journal. Presentation only. */
-:root{--paper:#fff;--cream:#f4f4ef;--ink:#20221f;--line:#cccfc7;--maquis:#59634e;--rule:#252923;--gutter:clamp(1.25rem,5vw,6rem)}
+:root{--paper:#fff;--cream:#f4f4ef;--ink:#22211f;--line:#cecdcb;--maquis:#5e5d5b;--rule:#282725;--gutter:clamp(1.25rem,5vw,6rem)}
 html{scroll-padding-top:125px}body{background:var(--paper)}
 .button:focus-visible,button:focus-visible{outline-color:var(--ink)}
 .button{border-radius:2rem;padding:.85rem 1.7rem;font-size:.875rem;letter-spacing:.035em;min-height:46px}
@@ -46,9 +46,9 @@ html{scroll-padding-top:125px}body{background:var(--paper)}
 .paper-actions{display:flex;flex-direction:column;align-items:center;gap:1.2rem;margin-top:1.6rem}.paper-actions .button{min-width:135px}
 .journal-link{font-size:.75rem;text-transform:uppercase;letter-spacing:.055em;text-decoration:none;display:inline-flex;gap:.65rem;align-items:center;min-height:34px}
 .journal-link:hover{text-decoration:underline;text-underline-offset:.25rem}.tiny-cross{display:inline-block;width:11px;height:11px;position:relative;flex-shrink:0}.tiny-cross::before,.tiny-cross::after{content:"";position:absolute;background:currentColor}.tiny-cross::before{width:11px;height:1px;top:5px;left:0}.tiny-cross::after{width:1px;height:11px;left:5px;top:0}
-.paper-footnote{font:italic 1rem/1.4 var(--serif);margin-top:1.35rem;padding-top:.9rem;border-top:1px solid #aeb4a5;width:fit-content}
+.paper-footnote{font:italic 1rem/1.4 var(--serif);margin-top:1.35rem;padding-top:.9rem;border-top:1px solid #b1b0ae;width:fit-content}
 .carnet-botanical{position:absolute;left:22%;top:37%;width:16%;height:51%;z-index:2;color:var(--maquis);pointer-events:none;transform:rotate(-17deg);transform-origin:50% 95%}
-.maquis-sprig{display:block;width:100%;height:100%;overflow:visible}.scene-compass{position:absolute;width:11%;height:18%;right:23%;top:26%;z-index:2;transform:rotate(14deg);color:#343c32;pointer-events:none}
+.maquis-sprig{display:block;width:100%;height:100%;overflow:visible}.scene-compass{position:absolute;width:11%;height:18%;right:23%;top:26%;z-index:2;transform:rotate(14deg);color:#393836;pointer-events:none}
 .scene-compass svg,.scene-horizon svg{width:100%;height:100%}.scene-horizon{position:absolute;width:15%;height:17%;left:7%;bottom:29%;z-index:2;color:var(--maquis);pointer-events:none}
 .scene-bottom{padding-bottom:1.4rem;border-bottom:1px solid var(--rule)}
 .atelier-reservation{margin-top:0;z-index:1;padding:3.8rem 0 1rem}.atelier-reservation>.eyebrow{text-align:center;margin-bottom:1.6rem}.atelier-reservation .stay-search{box-shadow:none;background:#fff;border-color:var(--rule)}
@@ -75,7 +75,7 @@ html{scroll-padding-top:125px}body{background:var(--paper)}
 .island-postcard{position:absolute;right:6%;top:0;width:20%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1rem}.island-postcard>.compass-drawing{width:80px;height:80px}.island-postcard>p{font:italic 2rem/1.1 var(--serif)}.island-postcard .button{font-size:.8rem;padding:.7rem 1rem;min-width:160px;max-width:100%}
 .stay-invitation{background:#f6f6f1;border-top:1px solid var(--rule);color:var(--ink);padding-block:6rem;position:relative}
 .stay-invitation .wrap{text-align:center}.stay-invitation h2{font-size:clamp(3.2rem,5.5vw,6rem);max-width:16ch;margin:0 auto}.stay-invitation p:not(.eyebrow){margin:1.6rem 0 2rem}.stay-invitation .button.light{color:white;background:var(--black);border-color:var(--black)}.stay-invitation .button.light:hover{background:#000;color:#fff}
-.hotel-footer{background:#191c18;color:#f8f8f0}.hotel-footer .secondary,.hotel-footer .footer-bottom{color:#c9cec5}.footer-brand>svg{width:70px;height:70px}.hotel-footer .wordmark>strong{font-size:2.8rem}.footer-grid nav a{font-size:.9375rem}.footer-bottom{border-color:#60665c}
+.hotel-footer{background:#1b1a18;color:#f8f8f0}.hotel-footer .secondary,.hotel-footer .footer-bottom{color:#cccbc9}.footer-brand>svg{width:70px;height:70px}.hotel-footer .wordmark>strong{font-size:2.8rem}.footer-grid nav a{font-size:.9375rem}.footer-bottom{border-color:#646361}
 
 /* Carry the same visual identity into every public page and booking screen. */
 body:not([data-route=home]) .page-intro{padding-block:4.5rem 3.5rem;text-align:center}
@@ -83,7 +83,7 @@ body:not([data-route=home]) .page-intro{padding-block:4.5rem 3.5rem;text-align:c
 .story-lead-photo,.room-detail-photo{padding:8px;border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:5px;background:#fff}
 .story-lead-photo img,.room-detail-photo img{width:100%;height:100%;object-fit:cover}.prose-story{border-bottom:1px solid var(--line)}
 .printed-menu{border-color:var(--rule);outline:1px solid var(--rule);outline-offset:4px;background:#fff}.printed-menu .eyebrow{color:var(--maquis)}
-.printed-menu .button{width:100%}.booking-result,.panel,.booking-summary,.admin-panel{border-color:#bfc4b9}.booking-summary{background:#f6f6f1}
+.printed-menu .button{width:100%}.booking-result,.panel,.booking-summary,.admin-panel{border-color:#c2c1bf}.booking-summary{background:#f6f6f1}
 .booking-layout .stay-search,.service-booking-layout .panel{box-shadow:none}.admin-content .button,.admin-tabs .button{border-radius:0}
 .booking-confirmed h2,.service-confirmation h2{hyphens:none}.gallery-filters{justify-content:center}.filter-button{border-radius:2rem}
 .photo-grid figure{border:1px solid var(--rule);padding:7px;background:white}.photo-grid figcaption{padding:.7rem .2rem .3rem;font-size:.875rem}
@@ -120,8 +120,8 @@ body:not([data-route=home]) .page-intro{padding-block:4.5rem 3.5rem;text-align:c
 @media(max-width:360px){.carnet-scene{min-height:900px;padding-top:140px}.carnet-paper{left:8%;height:auto;min-height:575px}.journal-link{font-size:.75rem}}
 .atelier-header .header-actions .button{font-size:.875rem}.atelier-header .desktop-nav a{font-size:.875rem;letter-spacing:.035em}
 
-/* Carnet de voyage — lin, bronze et vert maquis */
-:root{--paper:#f4edde;--cream:#e9dfcc;--ink:#203b34;--black:#17382f;--line:#c5b99f;--rule:#9b8258;--maquis:#506548;--muted:#595c50;--bronze:#d9bd87}
+/* Carnet de voyage — lin, bronze et anthracite */
+:root{--paper:#f4edde;--cream:#e9dfcc;--ink:#2c2b29;--black:#272624;--line:#c5b99f;--rule:#9b8258;--maquis:#545351;--muted:#5a5957;--bronze:#d9bd87}
 .atelier-header,.home-hero.carnet-hero,.atelier-collection,.atelier-menu,.atelier-reservation{background:var(--paper)}
 .home-hero.carnet-hero{background:radial-gradient(ellipse at center,#fbf6eb,#ede2cd);padding-block:1.2rem 1.8rem}
 .carnet-running{color:#655132}
@@ -134,11 +134,11 @@ body:not([data-route=home]) .page-intro{padding-block:4.5rem 3.5rem;text-align:c
 .carnet-scene>.scene-room{grid-area:1/3;width:86%;justify-self:center}
 .carnet-scene>.scene-table{grid-area:3/1;width:76%;justify-self:center}
 .carnet-scene>.scene-maquis{grid-area:3/3}
-.carnet-scene>.carnet-paper{grid-area:1/2/4/3;align-self:center;background:linear-gradient(145deg,#24493e,#102f29);color:#fff7e8;border:1px solid #bca272;outline:1px solid #9a8053;outline-offset:5px;padding:clamp(28px,3vw,54px) clamp(17px,2vw,40px);box-shadow:0 18px 34px #3428121c}
+.carnet-scene>.carnet-paper{grid-area:1/2/4/3;align-self:center;background:linear-gradient(145deg,#363533,#1f1e1c);color:#fff7e8;border:1px solid #bca272;outline:1px solid #9a8053;outline-offset:5px;padding:clamp(28px,3vw,54px) clamp(17px,2vw,40px);box-shadow:0 18px 34px #3428121c}
 .carnet-paper :is(.eyebrow,.paper-emblem,.paper-footnote,.journal-link,h1 em){color:var(--bronze)}
 .carnet-paper .hero-content :is(h1,p){color:#fff8e9}
 .carnet-paper .hero-content h1{font-size:clamp(2.6rem,4.1vw,4.9rem);text-wrap:balance}
-.carnet-paper .button,.maquis-interlude .button{background:#ead2a4;border-color:#ead2a4;color:#142f29}
+.carnet-paper .button,.maquis-interlude .button{background:#ead2a4;border-color:#ead2a4;color:#201f1d}
 .carnet-paper .button:hover{background:#fff6e3}
 .carnet-paper::before,.carnet-paper::after{background:#cfb077;width:10px;height:10px;left:calc(50% - 5px)}
 .carnet-paper::before{top:-6px}.carnet-paper::after{bottom:-6px}
@@ -151,7 +151,7 @@ body:not([data-route=home]) .page-intro{padding-block:4.5rem 3.5rem;text-align:c
 .carnet-scene>.carnet-botanical{grid-area:3/1;justify-self:end;width:14%;height:55%}
 .carnet-scene>.scene-table{justify-self:start;width:77%}
 .atelier-collection{background:#e8ddc6}
-.maquis-interlude{background:#153a32;color:#f8eed8}
+.maquis-interlude{background:#282725;color:#f8eed8}
 .maquis-interlude :is(.island-quote,.eyebrow,.horizon-drawing){color:inherit}
 .maquis-interlude .horizon-drawing{color:var(--bronze)}
 .atelier-island{background:#ebe1cc}
@@ -195,14 +195,14 @@ body:not([data-route=home]) .page-intro{padding-block:4.5rem 3.5rem;text-align:c
 
 /* The photographic folios and the inside pages share the cover's materials. */
 @media screen {
- :root{--linen:#fcf6e8;--pine:#16392f;--gilt:#dbc093;--folio-shadow:0 12px 28px #47331514}
+ :root{--linen:#fcf6e8;--pine:#272624;--gilt:#dbc093;--folio-shadow:0 12px 28px #47331514}
  .carnet-frame,.photo-grid figure,.room-photo,.story-lead-photo,.room-detail-photo,.photo-dialog{
   background:var(--linen);border:1px solid var(--rule);outline:0;box-shadow:var(--folio-shadow)
  }
  .carnet-frame,.photo-grid figure{padding:clamp(5px,.55vw,9px)}
  .carnet-frame .frame-caption,.photo-grid figcaption,.photo-dialog figcaption,.island-gallery .island-photo figcaption{
   display:block;flex:none;margin:0;max-width:none;padding:.75em .65em .8em;
-  background:linear-gradient(110deg,#21483c,#12342d);color:#fff1d2;
+  background:linear-gradient(110deg,#343331,#232220);color:#fff1d2;
   border-top:2px solid #c9ab73;font:italic clamp(1.22rem,1.56vw,1.65rem)/1.23 var(--serif);
   letter-spacing:.016em;text-align:center;text-wrap:balance;overflow-wrap:anywhere
  }
@@ -215,7 +215,7 @@ body:not([data-route=home]) .page-intro{padding-block:4.5rem 3.5rem;text-align:c
  .carnet-frame:focus-visible,.room-photo:focus-visible,.photo-grid a:focus-visible{outline:3px solid #77551a;outline-offset:3px}
  .page-intro,.room-detail-intro{position:relative}
  .page-intro h1,.room-detail-intro h1,.prose-story h2,.room-detail-copy h2,.room-card-heading h3,.printed-menu h2{color:var(--pine);text-wrap:balance;overflow-wrap:anywhere;line-height:1.06}
- .page-intro .lead,.room-detail-intro .lead{color:#4b5345;max-width:56ch;line-height:1.75;text-wrap:pretty}
+ .page-intro .lead,.room-detail-intro .lead{color:#4f4e4c;max-width:56ch;line-height:1.75;text-wrap:pretty}
  .page-intro .eyebrow,.room-detail-intro .eyebrow,.printed-menu .eyebrow{color:#795c31;letter-spacing:.14em}
  .page-intro .eyebrow::after{content:"";display:block;width:52px;margin:1.1rem auto 0;border-top:1px solid var(--rule)}
  .page-intro{background:radial-gradient(ellipse at 50% 20%,#fff9eb99,transparent 71%)}
@@ -225,30 +225,30 @@ body:not([data-route=home]) .page-intro{padding-block:4.5rem 3.5rem;text-align:c
  .room-card-heading h3{min-width:0}
  .room-card-heading>span{border-block:1px solid var(--rule);color:#694d26;padding:.42rem .25rem;font-weight:600}
  .room-card-footer{border-color:var(--rule);flex-wrap:wrap}
- .room-facts,.quiet-panel,.booking-steps li[aria-current=step],.stay-invitation{color:var(--linen);background:linear-gradient(120deg,#21493e,#12332b);border-color:var(--rule)}
+ .room-facts,.quiet-panel,.booking-steps li[aria-current=step],.stay-invitation{color:var(--linen);background:linear-gradient(120deg,#353432,#22211f);border-color:var(--rule)}
  .room-facts,.quiet-panel{padding:clamp(1.25rem,3vw,3rem);box-shadow:inset 0 0 0 5px var(--pine),inset 0 0 0 6px #b69a64,var(--folio-shadow);min-width:0}
  .room-facts>span{border-color:#bca16f80;color:inherit;line-height:1.5;overflow-wrap:anywhere}
  .quiet-panel{margin-bottom:4rem}
  .quiet-panel p,.stay-invitation h2,.stay-invitation p{color:inherit}
  .stay-invitation .eyebrow{color:var(--gilt)}
- :is(.room-facts,.quiet-panel,.stay-invitation) .button,.stay-invitation .button.light{color:#143329;background:#edd4a3;border-color:#edd4a3;white-space:normal;text-align:center}
- :is(.room-facts,.quiet-panel,.stay-invitation) .button:hover,.stay-invitation .button.light:hover{background:#fff5df;color:#16392f}
+ :is(.room-facts,.quiet-panel,.stay-invitation) .button,.stay-invitation .button.light{color:#22211f;background:#edd4a3;border-color:#edd4a3;white-space:normal;text-align:center}
+ :is(.room-facts,.quiet-panel,.stay-invitation) .button:hover,.stay-invitation .button.light:hover{background:#fff5df;color:#272624}
  :is(.room-facts,.quiet-panel,.stay-invitation) .button:focus-visible{outline-color:#fff6dd}
  .printed-menu{background:var(--linen);outline:none;border-top:4px solid var(--rule);box-shadow:var(--folio-shadow);padding:clamp(1.35rem,2.4vw,2.6rem)}
  .printed-menu [data-price-kind=adult]{color:var(--pine);font-weight:600}
  .printed-menu li{border-color:#d6c6a9}
- .child-menu,.simulation-note{background:#e8ddc6;color:#384436;border-color:#917340}
+ .child-menu,.simulation-note{background:#e8ddc6;color:#3f3e3c;border-color:#917340}
  .booking-steps{background:#e9dfcb;border:1px solid #ad9366;align-items:stretch}
- .booking-steps li{display:grid;place-items:center;min-width:0;line-height:1.4;color:#364b3c;overflow-wrap:anywhere}
+ .booking-steps li{display:grid;place-items:center;min-width:0;line-height:1.4;color:#3c3b39;overflow-wrap:anywhere}
  .booking-steps li[aria-current=step]{border-bottom:3px solid #c9aa70}
  :is(.booking-layout,.service-booking-layout,.manage-layout) :is(.stay-search,.panel,.booking-summary,.service-summary),.printed-menu,.photo-dialog{background-color:var(--linen);border-color:#b1976d;box-shadow:var(--folio-shadow)}
  .booking-layout .booking-summary,.service-booking-layout .service-summary{background:#eae0ca;border-top:3px solid var(--rule)}
  .booking-result{border-top-color:#a98d5d}
  .booking-result img,.experience-list img,.restaurant-menu img{box-shadow:var(--folio-shadow)}
- main:not(:has(.admin-layout)) :is(input:not([type=checkbox],[type=radio],[type=submit],[type=button]),select,textarea):not([disabled]){background-color:#fffaf0;color:#16372c}
+ main:not(:has(.admin-layout)) :is(input:not([type=checkbox],[type=radio],[type=submit],[type=button]),select,textarea):not([disabled]){background-color:#fffaf0;color:#252422}
  .booking-layout .booking-summary{top:8rem}
  .atelier-header .language-picker nav{background:var(--linen);box-shadow:var(--folio-shadow)}
- .hotel-footer{background:#0e2823;color:#f9efd8}
+ .hotel-footer{background:#191816;color:#f9efd8}
  @media(max-width:850px){
   .carnet-scene .frame-caption{font-size:clamp(1.03rem,4.7vw,1.27rem);line-height:1.15;min-height:3.35em;padding:.35em .2em}
   .carnet-scene .frame-caption::before,.carnet-scene .frame-caption::after{display:none}
@@ -267,7 +267,7 @@ body:not([data-route=home]) .page-intro{padding-block:4.5rem 3.5rem;text-align:c
 }
 @media screen {
  .room-card .room-photo{padding-bottom:0;border-bottom:0;box-shadow:none}
- .room-card .room-card-heading{margin:0;padding:1rem clamp(.8rem,1.35vw,1.4rem);background:linear-gradient(115deg,#24493e,#12342d);color:#fff3d8;border:1px solid var(--rule);border-top:2px solid #c9ab73;box-shadow:var(--folio-shadow)}
+ .room-card .room-card-heading{margin:0;padding:1rem clamp(.8rem,1.35vw,1.4rem);background:linear-gradient(115deg,#363533,#232220);color:#fff3d8;border:1px solid var(--rule);border-top:2px solid #c9ab73;box-shadow:var(--folio-shadow)}
  .room-card .room-card-heading h3{color:inherit;font-style:italic;font-size:clamp(1.7rem,2.4vw,2.9rem);line-height:1.15}
  .room-card .room-card-heading>span{color:#f3d9a8;border-color:#bca16f80}
  .room-card-heading a:focus-visible{outline:2px solid #fff3d8;outline-offset:3px}

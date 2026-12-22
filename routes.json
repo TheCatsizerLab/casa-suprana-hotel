@@ -115,11 +115,6 @@
     "path": "/casa-suprana-hotel/accessibilite/"
   },
   {
-    "language": "fr",
-    "route": "credits",
-    "path": "/casa-suprana-hotel/credits/"
-  },
-  {
     "language": "en",
     "route": "home",
     "path": "/casa-suprana-hotel/en/"
@@ -233,11 +228,6 @@
     "language": "en",
     "route": "accessibility",
     "path": "/casa-suprana-hotel/en/accessibilite/"
-  },
-  {
-    "language": "en",
-    "route": "credits",
-    "path": "/casa-suprana-hotel/en/credits/"
   },
   {
     "language": "it",
@@ -355,11 +345,6 @@
     "path": "/casa-suprana-hotel/it/accessibilite/"
   },
   {
-    "language": "it",
-    "route": "credits",
-    "path": "/casa-suprana-hotel/it/credits/"
-  },
-  {
     "language": "es",
     "route": "home",
     "path": "/casa-suprana-hotel/es/"
@@ -475,11 +460,6 @@
     "path": "/casa-suprana-hotel/es/accessibilite/"
   },
   {
-    "language": "es",
-    "route": "credits",
-    "path": "/casa-suprana-hotel/es/credits/"
-  },
-  {
     "language": "de",
     "route": "home",
     "path": "/casa-suprana-hotel/de/"
@@ -593,10 +573,5 @@
     "language": "de",
     "route": "accessibility",
     "path": "/casa-suprana-hotel/de/accessibilite/"
-  },
-  {
-    "language": "de",
-    "route": "credits",
-    "path": "/casa-suprana-hotel/de/credits/"
   }
 ]

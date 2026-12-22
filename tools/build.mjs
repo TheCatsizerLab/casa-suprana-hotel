@@ -20,6 +20,10 @@ for(const item of manifest.assets)for(const lang of LANGUAGES)catalogs[lang]['im
 const routes=[];
 for(const lang of LANGUAGES){
  await fs.writeFile(path.join(root,'assets/i18n',lang+'.json'),JSON.stringify(catalogs[lang])+'\n');
+ const legacy=path.join(root,pathFor('home',lang).slice(BASE.length),'credits');
+ await fs.mkdir(legacy,{recursive:true});
+ await fs.writeFile(path.join(legacy,'index.html'),`<!doctype html><html lang="${lang}"><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=../"><title>Casa Suprana</title><a href="../">Casa Suprana</a></html>
+`);
  const views=makeViews(createI18n(lang,catalogs[lang]),manifest);
  for(const route of Object.keys(ROUTES)){
   const pathname=pathFor(route,lang),target=path.join(root,pathname.slice(BASE.length),'index.html');await fs.mkdir(path.dirname(target),{recursive:true});await fs.writeFile(target,views.document(route));routes.push({language:lang,route,path:pathname});
